@@ -1,4 +1,4 @@
-Welcome to the lazyload wiki!
+Welcome to the lazyload image wiki!
 # Introduction
 Lazyload image using ajax and lazyload technical.
 # Flow
